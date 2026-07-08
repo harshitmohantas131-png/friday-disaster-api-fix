@@ -60,3 +60,5 @@ Your job is to find and fix all 8 bugs. The files contain comments pointing you 
 - **GitHub PR** — Branch named `fix/friday-disaster-[your-name]`. Must include a clear title and a description outlining your fixes.
 
 - **Google Drive Video** — A 3-5 minute video walking through demonstrating the fixed API endpoints working correctly in Postman or Thunder Client. Make sure the link permissions are set to "Anyone with the link can edit".
+
+// Created by Harshit Mohanta
